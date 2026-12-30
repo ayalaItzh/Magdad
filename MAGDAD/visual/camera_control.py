@@ -81,3 +81,25 @@ def take_n_pictures_no_click(n, name):
     print("End")
     cam.release()
     return
+
+
+import os
+
+
+if __name__ == "__main__":
+    check_cameras_available()
+    # open_camera_video(1)
+    # take_a_picture("test")
+    # take_n_pictures(5, "test")
+    # take_n_pictures_no_click(5, "test")
+    video_capture = cv2.VideoCapture('video')
+    while True:
+        _, frame = video_capture.read()
+        found = detect_something(frame)
+        if found :
+            os.system("aplay 'alarm'")
+        cv2.imshow('Video',frame)
+        if cv2.waitKey(1) & 0xFF == ord('q'):
+            break
+    video_capture.release()
+    cv2.destroyAllWindows()

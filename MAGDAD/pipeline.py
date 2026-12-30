@@ -36,9 +36,9 @@ def aim():
 def run(source, live):
     yolo = YOLO(folder / "weights.pt")
     audio_model = None
-    if live:
-        audio_model = AudioClassifier.from_checkpoint(str(checkpoint))
-        classes = get_class_mapping_from_dir(str(audio_folder / "data"))
+   # if live:
+    #    audio_model = AudioClassifier.from_checkpoint(str(checkpoint))
+     #   classes = get_class_mapping_from_dir(str(audio_folder / "data"))
 
     camera = cv2.VideoCapture(source)
     last_clip = None

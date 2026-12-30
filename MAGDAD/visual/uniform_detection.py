@@ -14,7 +14,7 @@ result = client.run_workflow(
     workspace_name="roys-workspace-2g2r7",
     workflow_id="uniform-detection-poc-1-yolov8s-t1-vuniform-detection-poc-1-yolov8s-t1-logic",
     images={
-        "image": "image3.jpg", # Path to your image file
+        "image": "test.jpg", # Path to your image file
     },
     use_cache=True # Speeds up repeated requests
 )
